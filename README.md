@@ -78,6 +78,7 @@ A personal archive of solved LeetCode challenges, showcasing problem-solving ski
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Mohit-jpg-dot/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Mohit-jpg-dot/LeetCode/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/Mohit-jpg-dot/LeetCode/tree/master/0041-first-missing-positive) |
+| [0047-permutations-ii](https://github.com/Mohit-jpg-dot/LeetCode/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/Mohit-jpg-dot/LeetCode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/Mohit-jpg-dot/LeetCode/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/Mohit-jpg-dot/LeetCode/tree/master/0054-spiral-matrix) |
@@ -215,6 +216,7 @@ A personal archive of solved LeetCode challenges, showcasing problem-solving ski
 ## Backtracking
 |  |
 | ------- |
+| [0047-permutations-ii](https://github.com/Mohit-jpg-dot/LeetCode/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/Mohit-jpg-dot/LeetCode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Mohit-jpg-dot/LeetCode/tree/master/0090-subsets-ii) |
 | [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/Mohit-jpg-dot/LeetCode/tree/master/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n) |
@@ -440,6 +442,7 @@ A personal archive of solved LeetCode challenges, showcasing problem-solving ski
 ## Sorting
 |  |
 | ------- |
+| [0047-permutations-ii](https://github.com/Mohit-jpg-dot/LeetCode/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/Mohit-jpg-dot/LeetCode/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/Mohit-jpg-dot/LeetCode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Mohit-jpg-dot/LeetCode/tree/master/0169-majority-element) |
