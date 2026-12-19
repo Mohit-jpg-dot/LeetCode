@@ -78,6 +78,7 @@ A personal archive of solved LeetCode challenges, showcasing problem-solving ski
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Mohit-jpg-dot/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Mohit-jpg-dot/LeetCode/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/Mohit-jpg-dot/LeetCode/tree/master/0041-first-missing-positive) |
+| [0046-permutations](https://github.com/Mohit-jpg-dot/LeetCode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Mohit-jpg-dot/LeetCode/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/Mohit-jpg-dot/LeetCode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/Mohit-jpg-dot/LeetCode/tree/master/0049-group-anagrams) |
@@ -216,6 +217,7 @@ A personal archive of solved LeetCode challenges, showcasing problem-solving ski
 ## Backtracking
 |  |
 | ------- |
+| [0046-permutations](https://github.com/Mohit-jpg-dot/LeetCode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Mohit-jpg-dot/LeetCode/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/Mohit-jpg-dot/LeetCode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Mohit-jpg-dot/LeetCode/tree/master/0090-subsets-ii) |
